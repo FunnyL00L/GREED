@@ -1,0 +1,6 @@
+{
+  "name": "GridStudio — Instagram 3×4 Feed & Divisi",
+  "description": "Studio desain feed Instagram 3×4 dan slide anggota divisi dengan tipografi vertikal, teks SIE horisontal di belakang, serta penyimpanan gambar lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
